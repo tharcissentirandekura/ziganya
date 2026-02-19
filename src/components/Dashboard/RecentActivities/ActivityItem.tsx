@@ -1,3 +1,4 @@
+import React from "react";
 
 interface ActivityItemProps {
     icon: React.ReactNode;
